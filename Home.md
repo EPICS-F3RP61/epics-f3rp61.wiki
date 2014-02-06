@@ -1,5 +1,7 @@
 This page is under construction. Please go to http://www-linac.kek.jp/cont/epics/f3rp61/ for the official information.
 
+# Device and Driver Support for Yokogawa's F3RP61
+
 F3RP61 (or e-RT3 2.0) provides an ideal platform of the combination of realtime Linux, digital/analog I/O and embedded EPICS. Vender-supported Linux with PREEMPT_RT ensures the latency less than 100 microseconds. FAM3 I/O bus access enables the integration of various FAM3 I/O modules. Embedded EPICS greatly reduces the system development efforts with standard EPICS facilities without the need for asynchronous driver. Furthermore, the system can accommodate a conventional ladder CPU.
 
 Even customized modules can be fabricated for our specific needs under the support called I/O-Open.
