@@ -24,7 +24,7 @@
 * Note: This EPICS device support V1.0 should work with Yokogawa's BSP (Firmware) both R1.01 and R2.01 (See [the patch](Patches) for R2.01).
 
 ## Misc
-* [Board Support Package (BSP) R2.01 from Yokogawa (Internal only)](http://www-linac2.kek.jp/cont/epics/f3rp61/SFRD11JCW_R201/)
+* [Board Support Package (BSP) R2.01 from Yokogawa (KEK Internal only)](http://www-linac2.kek.jp/cont/epics/f3rp61/SFRD11JCW_R201/)
 * Document: [How to make bootable CF for F3RP61 [html]](http://www-linac.kek.jp/cont/epics/f3rp61/CF/CF.html)
 
 
