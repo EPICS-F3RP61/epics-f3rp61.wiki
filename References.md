@@ -68,4 +68,4 @@ Development of Embedded EPICS on F3RP61-2L [jacow], A. Uchiyama et al., Proc of 
 
 * [F3PP61 (e-RT3) Product Information (Japanese)](http://www.yokogawa.co.jp/rtos/Products/rtos-prdcpu9-ja.htm)
 
-* [F3RP61 (e-RT3) Technical Information (Japanese)](http://www.yokogawa.co.jp/rtos/php/index.php), [Login](http://www.yokogawa.co.jp/rtos/php/member.php) (User registration is required.)
+* [F3RP61 (e-RT3) Technical Information (Japanese)](http://www.yokogawa.co.jp/rtos/php/index.php), [(Login)](http://www.yokogawa.co.jp/rtos/php/member.php) (User registration is required.)
