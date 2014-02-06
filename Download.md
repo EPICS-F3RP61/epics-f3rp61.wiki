@@ -19,7 +19,7 @@
 * Note: This EPICS device support V1.1 should work with Yokogawa's BSP (Firmware) R2.01 on F3RP61. This version supports more registers such as mode registers and the FL-net communication module. The support for the image processing module will be provided separately.
 
 ## Version 1.0 (2009.4.2)
-* [Device and Driver Support for F3RP61 (Version 1.0) [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/f3rp61-devsup_090420.pdf) [[word]](http://www-linac.kek.jp/cont/epics/f3rp61/f3rp61-devsup_090420.doc)
+* [Device and Driver Support for F3RP61 (Version 1.0) [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/f3rp61-devsup_090420.pdf) [ [word]](http://www-linac.kek.jp/cont/epics/f3rp61/f3rp61-devsup_090420.doc)
 * [Device support: f3rp61_090402.tar.gz [tar.gz]](http://www-linac.kek.jp/cont/epics/f3rp61/f3rp61_090402.tar.gz)
 * Note: This EPICS device support V1.0 should work with Yokogawa's BSP (Firmware) both R1.01 and R2.01 (See [the patch](Patches) for R2.01).
 
