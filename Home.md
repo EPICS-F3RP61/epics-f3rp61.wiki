@@ -7,3 +7,6 @@ Even customized modules can be fabricated for our specific needs under the suppo
 Yokogawa succeeded to develop such an ideal controller based on the request from KEK control groups in 2008. Since then, many controllers in EPICS system were implemented.
 
 Please send your comments and questions to K.Furukawa or J.Odagiri
+
+## Reference
+* [Reference]
