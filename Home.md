@@ -12,7 +12,9 @@ Please send your comments and questions to K.Furukawa or J.Odagiri
 
 ## Download the latest version
 
+* We are preparing version 1.3.0.
 
+## Other information
 * [Download old versions](Download)
 * [References](References)
 * [Pathces](Patches)
