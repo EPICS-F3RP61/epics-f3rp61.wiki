@@ -27,3 +27,9 @@ Please send your comments and questions to K.Furukawa or J.Odagiri
     * [Memory-consuming test program](http://www-linac.kek.jp/cont/epics/f3rp61/memory.html)
 * [References](References)
 * [Pathces](Patches)
+
+## Pictures
+
+### Beam mask controller at KEKB
+
+[[images/rp61-mask4.jpg|]]
