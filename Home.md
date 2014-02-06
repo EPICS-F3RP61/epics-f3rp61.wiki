@@ -8,5 +8,5 @@ Yokogawa succeeded to develop such an ideal controller based on the request from
 
 Please send your comments and questions to K.Furukawa or J.Odagiri
 
-## Reference
-* [Reference]
+## Other pages
+* [References](References)
