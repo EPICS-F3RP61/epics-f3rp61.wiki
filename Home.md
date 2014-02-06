@@ -16,5 +16,14 @@ Please send your comments and questions to K.Furukawa or J.Odagiri
 
 ## Other information
 * [Download old versions](Download)
+* Samples applications
+    * Sample sequencer for F3YP18 motion controller module: [f3yp18.tar.gz [tar.gz]](http://www-linac.kek.jp/cont/epics/f3rp61/f3yp18.tar.gz)
+* Tested software modules on F3RP61
+    * [Building and testing procServ-2.5.1 (in Japanese)](http://www-linac.kek.jp/cont/epics/f3rp61/procServ-2.5.1_test.html)
+    * [Building and testing autosave_R4-7 (in Japanese)](http://www-linac.kek.jp/cont/epics/f3rp61/autosave.html)
+    * [Formating User SRAM (ext2, in Japanese)](http://www-linac.kek.jp/cont/epics/f3rp61/USER_SRAM.html)
+    * [Formating disk with ext3](http://www-linac.kek.jp/cont/epics/f3rp61/ext3.html)
+    * [Testing ntp](http://www-linac.kek.jp/cont/epics/f3rp61/ntp.html)
+    * [Memory-consuming test program](http://www-linac.kek.jp/cont/epics/f3rp61/memory.html)
 * [References](References)
 * [Pathces](Patches)
