@@ -13,8 +13,6 @@ Please send your comments and questions to K.Furukawa or J.Odagiri
 ## Download the latest version
 
 
-
-
-## Other pages
+* [Download old versions](Download)
 * [References](References)
 * [Pathces](Patches)
