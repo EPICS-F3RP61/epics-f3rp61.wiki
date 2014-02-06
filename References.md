@@ -1,39 +1,22 @@
 # Presentations
-F3RP61 boot up with EPICS IOC [pdf] by T. Nakamura (Jan.2013)
-
-IOC performance on F3RP61 [pdf] by H. Kaji, EPICS collaboration meeting, Postech, Korea (Oct.2012)
-
-Application of Embedded EPICS to SuperKEKB Accelerator Control[pdf] (in Japanese) by J. Odagiri, 9th Annual Meeting of PASJ, Osaka (Aug.2012)
-
-Application of Embedded EPICS to SuperKEKB Vacuum Control System [pdf] by S. Terui, EPICS Collaboration Meeting, San Francisco (April.2012)
-
-The Performance Test of F3RP61 and Its Application in CSNS Experimental Control System [pdf] by J. Zhuang et al., 13th International Conference on Accelerator and Large Experimental Physics and Industrial Contorl Systems (ICALEPCS 2011), Grenoble, France(Oct.2011)
-
-Application of Embedded EPICS to LLRF Control System for SuperKEKB [pdf] (in Japanese) by J. Odagiri, 8th Annual Meeting of PASJ, Tsukuba (Aug.2011)
-
-Demonstration of Embedded EPICS on F3RP61 PLC [pdf] by N. Kamikubota, EPICS Collaboration Meeting, NSRRC (June2011)
-
-Development of EPICS Embedded Image Processing System [pdf] by T. Obina, EPICS Collaboration Meeting, NSRRC (June2011)
-
-Real-time Performance Improvement of EPICS on F3RP61 [pdf] by H. Shiratsu (Yokogawa), EPICS Collaboration Meeting, NSRRC (June2011)
-
-New Screen Monitor Controls at KEK Electron Linac [pdf] (in Japanese) by K. Mikawa, Gijutsu-Koryukai, KEK (Oct.2010)
-
-F3RP61 Recipe [pdf] (in Japanese) by J. Odagiri (Oct.2010)
-
-Application of PLC with embedded Linux OS [pdf] (in Japanese) by J. Odagiri, Gijutsu-Kenshukai, PASJ2010 (Aug.2010)
-
-e-RT3 Real-time Linux Controller [pdf] (Internal only) by H. Shiratsu (Yokogawa), KEK (Jun.2010)
-
-Development and Application of "EPICS on F3RP61" [pdf] (in Japanese) by J. Odagiri, Gijutsu-Koryukai, KEK (Mar.2010)
-
-Application of EPICS on F3RP61 to Accelerator Control [pdf] by J. Odagiri et al., THD005, ICALEPCS2009 (Oct.2009)
-
-Real-time Performance Improvement of "EPICS on F3RP61" [pdf] by H. Shiratsu (Yokogawa), EPICS collaboration meeting, Kobe (Oct.2009)
-
-Demonstration on EPICS on F3RP61 [pdf] by J.Odagiri (Jun.2009)
-
-F3RP61-based Embedded IOCs for Accelerator Controls at KEK [pdf] by K.Furukawa (Jun.2009)
+* [F3RP61 boot up with EPICS IOC [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/nakamura-bootup-130117.pdf) by T. Nakamura (Jan.2013)
+* [IOC performance on F3RP61 [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/kaji-performance-121024v2.pdf) by H. Kaji, EPICS collaboration meeting, Postech, Korea (Oct.2012)
+* [Application of Embedded EPICS to SuperKEKB Accelerator Control[pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/FRUH03_oral.pdf) (in Japanese) by J. Odagiri, 9th Annual Meeting of PASJ, Osaka (Aug.2012)
+* [Application of Embedded EPICS to SuperKEKB Vacuum Control System [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/Shinji_Friday_Application_Embedded_SuperKEKB.pdf) by S. Terui, EPICS Collaboration Meeting, San Francisco (April.2012)
+* [The Performance Test of F3RP61 and Its Application in CSNS Experimental Control System [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/WEPKN027_poster.pdf) by J. Zhuang et al., 13th International Conference on Accelerator and Large Experimental Physics and Industrial Contorl Systems (ICALEPCS 2011), Grenoble, France(Oct.2011)
+* [Application of Embedded EPICS to LLRF Control System for SuperKEKB [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/WEMH10.pdf) (in Japanese) by J. Odagiri, 8th Annual Meeting of PASJ, Tsukuba (Aug.2011)
+* [Demonstration of Embedded EPICS on F3RP61 PLC [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/Kamikubota.pdf) by N. Kamikubota, EPICS Collaboration Meeting, NSRRC (June2011)
+* [Development of EPICS Embedded Image Processing System [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/ImageProcessingSystem.pdf) by T. Obina, EPICS Collaboration Meeting, NSRRC (June2011)
+* [Real-time Performance Improvement of EPICS on F3RP61 [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/shiratsu.pdf) by H. Shiratsu (Yokogawa), EPICS Collaboration Meeting, NSRRC (June2011)
+* [New Screen Monitor Controls at KEK Electron Linac [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/koryukai-mikawa-oct2010.pdf) (in Japanese) by K. Mikawa, Gijutsu-Koryukai, KEK (Oct.2010)
+* [F3RP61 Recipe [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/howtoRP-odagiri-oct2010.pdf) (in Japanese) by J. Odagiri (Oct.2010)
+* [Application of PLC with embedded Linux OS [pdf]](http://www-linac.kek.jp/linac-paper/2009/ical09-odagiri-rp61-slide.pdf) (in Japanese) by J. Odagiri, Gijutsu-Kenshukai, PASJ2010 (Aug.2010)
+* [e-RT3 Real-time Linux Controller [pdf] (Internal only) by H. Shiratsu (Yokogawa), KEK (Jun.2010)
+* [Development and Application of "EPICS on F3RP61" [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/koryukai-odagiri-mar2010.pdf) (in Japanese) by J. Odagiri, Gijutsu-Koryukai, KEK (Mar.2010)
+* [Application of EPICS on F3RP61 to Accelerator Control [pdf]](http://www-linac.kek.jp/linac-paper/2009/ical09-odagiri-rp61-slide.pdf) by J. Odagiri et al., THD005, ICALEPCS2009 (Oct.2009)
+* [Real-time Performance Improvement of "EPICS on F3RP61" [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/epics09/epics09-ert3-shiratsu.pdf) by H. Shiratsu (Yokogawa), EPICS collaboration meeting, Kobe (Oct.2009)
+* [Demonstration on EPICS on F3RP61 [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/demo-odagiri.pdf) by J.Odagiri (Jun.2009)
+* [F3RP61-based Embedded IOCs for Accelerator Controls at KEK [pdf]](http://www-linac.kek.jp/cont/epics/f3rp61/rp61-ioc-furukawa.pdf) by K.Furukawa (Jun.2009)
 
 # Articles
 
