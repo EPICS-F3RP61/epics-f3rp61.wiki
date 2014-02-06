@@ -1,0 +1,71 @@
+# Presentations
+F3RP61 boot up with EPICS IOC [pdf] by T. Nakamura (Jan.2013)
+
+IOC performance on F3RP61 [pdf] by H. Kaji, EPICS collaboration meeting, Postech, Korea (Oct.2012)
+
+Application of Embedded EPICS to SuperKEKB Accelerator Control[pdf] (in Japanese) by J. Odagiri, 9th Annual Meeting of PASJ, Osaka (Aug.2012)
+
+Application of Embedded EPICS to SuperKEKB Vacuum Control System [pdf] by S. Terui, EPICS Collaboration Meeting, San Francisco (April.2012)
+
+The Performance Test of F3RP61 and Its Application in CSNS Experimental Control System [pdf] by J. Zhuang et al., 13th International Conference on Accelerator and Large Experimental Physics and Industrial Contorl Systems (ICALEPCS 2011), Grenoble, France(Oct.2011)
+
+Application of Embedded EPICS to LLRF Control System for SuperKEKB [pdf] (in Japanese) by J. Odagiri, 8th Annual Meeting of PASJ, Tsukuba (Aug.2011)
+
+Demonstration of Embedded EPICS on F3RP61 PLC [pdf] by N. Kamikubota, EPICS Collaboration Meeting, NSRRC (June2011)
+
+Development of EPICS Embedded Image Processing System [pdf] by T. Obina, EPICS Collaboration Meeting, NSRRC (June2011)
+
+Real-time Performance Improvement of EPICS on F3RP61 [pdf] by H. Shiratsu (Yokogawa), EPICS Collaboration Meeting, NSRRC (June2011)
+
+New Screen Monitor Controls at KEK Electron Linac [pdf] (in Japanese) by K. Mikawa, Gijutsu-Koryukai, KEK (Oct.2010)
+
+F3RP61 Recipe [pdf] (in Japanese) by J. Odagiri (Oct.2010)
+
+Application of PLC with embedded Linux OS [pdf] (in Japanese) by J. Odagiri, Gijutsu-Kenshukai, PASJ2010 (Aug.2010)
+
+e-RT3 Real-time Linux Controller [pdf] (Internal only) by H. Shiratsu (Yokogawa), KEK (Jun.2010)
+
+Development and Application of "EPICS on F3RP61" [pdf] (in Japanese) by J. Odagiri, Gijutsu-Koryukai, KEK (Mar.2010)
+
+Application of EPICS on F3RP61 to Accelerator Control [pdf] by J. Odagiri et al., THD005, ICALEPCS2009 (Oct.2009)
+
+Real-time Performance Improvement of "EPICS on F3RP61" [pdf] by H. Shiratsu (Yokogawa), EPICS collaboration meeting, Kobe (Oct.2009)
+
+Demonstration on EPICS on F3RP61 [pdf] by J.Odagiri (Jun.2009)
+
+F3RP61-based Embedded IOCs for Accelerator Controls at KEK [pdf] by K.Furukawa (Jun.2009)
+
+# Articles
+Integration of PLC with EPICS IOC for SuperKEKB Control System [pdf] by J. Odagiri et al., Proc of ICALEPCS2013, San Francisco, US, Oct.2013, pp., (MOCOBAB02)
+
+Design and development of the CSNS ion source control system [pdf] by Y.H Lu et al., ArXiv:1304.2898
+
+The Performance Test of F3RP61 and Its Application in CSNS Experimental Control System [pdf] by J. Zhuang et al., 13th International Conference on Accelerator and Large Experimental Physics and Industrial Contorl Systems (ICALEPCS 2011), Grenoble, France(Oct.2011)
+
+Development of Image Processing System on Embedded EPICS for Beam Diagnostics [pdf], J. Odagiri et al., Proc of PCaPAC2010, Saskatoon, Canada, Oct. 2010 (THPL018) pp.165-167.
+
+STARS on PLC [pdf], T. Kosuge and K. Nigorikawa, Proc of PCaPAC2010, Saskatoon, Canada, Oct. 2010 (WEPL022) pp.73-75.
+
+Control of the Pulse Magnet Power Supply by EPICS IOC Embedded PLC [jacow], C.Y. Wu et al., Proc of IPAC2010, Kyoto, Japan, May. 2010, (WEPEB020), pp.2731-2733.
+
+Development and Applications of "EPICS on F3RP61" (in Japanese) [pdf], J. Odagiri et al., Jan. 2010.
+
+Application of EPICS on F3RP61 to Accelerator Control [pdf], J. Odagiri et al., Proc of ICALEPCS2009, Kobe, Japan, Oct. 2009, pp.916-918, (THD005).
+
+Embedded EPICS Controller for KEKB Pulsed Quadrupole Magnet Power Supply [pdf], K. Mikawa et al., Proc of ICALEPCS2009, Kobe, Japan, Oct. 2009, pp.558-560, (WEP082).
+
+Upgrading the Control System of the Movable Masks for KEKB [pdf], T. Nakamura et al., Proc of ICALEPCS2009, Kobe, Japan, Oct. 2009, pp.546-548, (WEP074).
+
+Data Acquisition System of Beam Loss Monitors of the J-PARC Main Ring [pdf], S. Motohashi et al., Proc of ICALEPCS2009, Kobe, Japan, Oct. 2009, pp.537-539, (WEP070)
+
+Control of the J-PARC Slow Extraction Line Based on Embedded EPICS [pdf], M. Takagi et al., Proc of ICALEPCS2009, Kobe, Japan, Oct. 2009, pp.549-551 (WEP076)
+
+Upgrading the Control System of RIKEN RI Beam Factory for New Injector [pdf], M. Komiyama et al., Proc of ICALEPCS2009, Kobe, Japan, Oct. 2009, pp.277-279 (TUP084)
+
+Development of Embedded EPICS on F3RP61-2L [jacow], A. Uchiyama et al., Proc of PCaPAC2008, Ljubljana, Slovenia, Oct. 2008, pp.145-147 (WEX03)
+
+# Links
+
+* [F3PP61 (e-RT3) Product Information (Japanese)](http://www.yokogawa.co.jp/rtos/Products/rtos-prdcpu9-ja.htm)
+
+* [F3RP61 (e-RT3) Technical Information (Japanese)](http://www.yokogawa.co.jp/rtos/php/index.php), [Login](http://www.yokogawa.co.jp/rtos/php/member.php) (User registration is required.)
