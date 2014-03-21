@@ -12,7 +12,8 @@ Please send your comments and questions to K.Furukawa or J.Odagiri
 
 ## Download the latest version
 
-* We are preparing version 1.3.0.
+* Download source code: https://github.com/EPICS-F3RP61/epics-f3rp61/wiki/download/f3rp61-1.3.0.tar.gz
+* Corresponding test reports can be downloaded from here: https://github.com/EPICS-F3RP61/epics-f3rp61/tree/master/f3rp61-test-reports
 
 ## Other information
 * [Download old versions](Download)
