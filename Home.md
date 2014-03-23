@@ -12,7 +12,7 @@ Please send your comments and questions to K.Furukawa or J.Odagiri
 
 ### Version 1.3.0 (2014.03.22)
 * Document: [Device and Driver Support for F3RP61 (Version 1.3.0) [pdf]](https://github.com/EPICS-F3RP61/epics-f3rp61/wiki/download/DevSup_F3RP61-1.3.0.pdf)
-* Device support: [f3rp61-1.3.0.tar.gz](https://github.com/EPICS-F3RP61/epics-f3rp61/wiki/download/f3rp61-1.3.0.tar.gz)
+* Device support: [f3rp61-1.3.0.tar.gz [tar.gz]](https://github.com/EPICS-F3RP61/epics-f3rp61/wiki/download/f3rp61-1.3.0.tar.gz)
 * [Test Reports](https://github.com/EPICS-F3RP61/epics-f3rp61/tree/v1.3.0/f3rp61-test-reports)
 
 ## Other information
